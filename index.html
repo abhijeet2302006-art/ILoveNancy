@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Question for Nancy</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: "Segoe UI", sans-serif;
+      color: #5a0b2e;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px 30px;
+      border-radius: 18px;
+      max-width: 420px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .details {
+      font-size: 1.05rem;
+      margin: 10px 0;
+    }
+
+    .heart {
+      font-size: 2.5rem;
+      margin: 15px 0;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 26px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: #d81b60;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #ad1457;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Patient Case File</h1>
+    <div class="subtitle">Strictly Confidential ❤️</div>
+
+    <div class="details"><strong>Patient:</strong> Nancy</div>
+    <div class="details"><strong>Diagnosis:</strong> Stole my heart</div>
+    <div class="details"><strong>Symptoms:</strong> Smiles, laughter, chaos</div>
+    <div class="details"><strong>Prescribed Treatment:</strong> Us</div>
+
+    <div class="heart">💖</div>
+
+    <button onclick="reveal()">Open Case</button>
+
+    <div id="proposal" class="hidden">
+      Nancy, will you be my Valentine? 🌹
+    </div>
+  </div>
+
+  <script>
+    function reveal() {
+      document.getElementById("proposal").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
